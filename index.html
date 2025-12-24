@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Task Cards App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="app">
+        <h2>Create your Task !</h2>
+        <button id="add-btn">Add Task</button>
+
+        <div id="todo-list"></div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay" class="hidden"></div>
+
+    <!-- Modal -->
+    <div id="task-modal" class="modal hidden">
+        <h3>Add / Edit Task</h3>
+
+        <input
+            type="text"
+            id="modal-title"
+            placeholder="Task title"
+        />
+
+        <textarea
+            id="modal-desc"
+            placeholder="Task description"
+        ></textarea>
+
+        <div class="modal-actions">
+            <button id="save-task">Save</button>
+            <button id="cancel-task">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
